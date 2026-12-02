@@ -1,10 +1,8 @@
-"""One-time DM to users who set up Last.fm with their own API key.
-
-Personal Last.fm API keys stop working for free accounts on 1 Dec 2026. Their
-status keeps updating through the server's key and their saved username, but
-we ask them to connect properly so we know the username is theirs.
-"""
-
+# One-time DM to users who set up Last.fm with their own API key.
+#
+# Personal Last.fm API keys stop working for free accounts on 1 Dec 2026. Their
+# status keeps updating through the server's key and their saved username, but
+# we ask them to connect properly so we know the username is theirs.
 import asyncio
 import logging
 

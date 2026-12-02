@@ -1,13 +1,11 @@
-"""Last.fm web authentication ("OAuth app") helpers.
-
-Flow (https://www.last.fm/api/webauth):
-1. Send the user to https://www.last.fm/api/auth/?api_key=KEY&cb=CALLBACK
-2. Last.fm redirects back to CALLBACK with ?token=TOKEN once they allow access
-3. Exchange the token for a session key with the signed auth.getSession call
-
-The session key never expires unless the user revokes access on Last.fm.
-"""
-
+# Last.fm web authentication ("OAuth app") helpers.
+#
+# Flow (https://www.last.fm/api/webauth):
+# 1. Send the user to https://www.last.fm/api/auth/?api_key=KEY&cb=CALLBACK
+# 2. Last.fm redirects back to CALLBACK with ?token=TOKEN once they allow access
+# 3. Exchange the token for a session key with the signed auth.getSession call
+#
+# The session key never expires unless the user revokes access on Last.fm.
 import hashlib
 import hmac
 import logging
