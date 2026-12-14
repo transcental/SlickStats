@@ -7,8 +7,7 @@ import asyncio
 import logging
 
 from utils.env import env
-from utils.lastfm_auth import auth_url
-from utils.lastfm_auth import DM_STATE_MAX_AGE
+from utils.lastfm_auth import DM_STATE_MAX_AGE, auth_url
 
 DM_FLAG = "lastfm_migration_dm_sent"
 

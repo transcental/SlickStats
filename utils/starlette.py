@@ -7,13 +7,10 @@ from starlette.requests import Request
 from starlette.responses import HTMLResponse
 from starlette.routing import Route
 
-from app import main
-from app import publish_home
+from app import main, publish_home
 from utils.db import update_user_settings
 from utils.env import env
-from utils.lastfm_auth import CALLBACK_PATH
-from utils.lastfm_auth import get_session
-from utils.lastfm_auth import read_state
+from utils.lastfm_auth import CALLBACK_PATH, get_session, read_state
 from utils.slack import app as slack_app
 
 req_handler = AsyncSlackRequestHandler(slack_app)
